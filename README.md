@@ -19,7 +19,7 @@ A local-first operational intelligence suite built with Python, Streamlit and SQ
 
 <br/>
 
-![ChurnGuard Preview](assets/demo-preview.svg)
+
 
 </div>
 
