@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" rx="16" fill="#0b1120"/>
+  <rect x="28" y="28" width="1144" height="464" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="64" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">ChurnGuard - Operational Suite Demo</text>
+  <text x="64" y="118" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Local-first Streamlit + SQLite: Retention Radar, Payout Math, Lead Email Check, Audit Trail</text>
+  <rect x="64" y="156" width="250" height="190" rx="10" fill="#0f172a" stroke="#38bdf8"/>
+  <text x="86" y="198" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Retention Radar</text>
+  <text x="86" y="234" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="15">HIGH / MEDIUM / LOW</text>
+  <text x="86" y="264" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Tenure, tasks, conversion</text>
+  <text x="86" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Filters &amp; record delete</text>
+  <rect x="336" y="156" width="250" height="190" rx="10" fill="#0f172a" stroke="#f59e0b"/>
+  <text x="358" y="198" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Payout Calculator</text>
+  <text x="358" y="234" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="15">Base + Deals*Rate + Bonus</text>
+  <text x="358" y="264" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Transparent line items</text>
+  <text x="358" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Instant verification</text>
+  <rect x="608" y="156" width="250" height="190" rx="10" fill="#0f172a" stroke="#34d399"/>
+  <text x="630" y="198" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Lead Email Check</text>
+  <text x="630" y="234" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="15">Syntax + Disposable Guard</text>
+  <text x="630" y="264" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Throwaway domain flags</text>
+  <text x="630" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Clean queue intake</text>
+  <rect x="880" y="156" width="256" height="190" rx="10" fill="#0f172a" stroke="#a78bfa"/>
+  <text x="902" y="198" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Audit Trail &amp; Export</text>
+  <text x="902" y="234" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="15">SQLite: churnguard.db</text>
+  <text x="902" y="264" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">audit_logs table</text>
+  <text x="902" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">CSV &amp; JSON downloads</text>
+  <rect x="64" y="382" width="1072" height="72" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <text x="88" y="425" fill="#cbd5e1" font-family="Consolas, monospace" font-size="17">git clone https://github.com/Anas-Abdullah-Sec/ChurnGuard.git &amp;
+</svg>
